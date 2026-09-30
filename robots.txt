@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://home.xn--ytoo-eq8fv75c78zwj7a.com/sitemap.xml
